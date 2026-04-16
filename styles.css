@@ -1,0 +1,176 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1018;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  width: 90%;
+  max-width: 600px;
+  background: #121822;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #7ef29a;
+}
+
+.status-pill {
+  font-size: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+.subtext {
+  opacity: 0.8;
+}
+
+.terminal {
+  margin-top: 20px;
+}
+
+.line {
+  margin-bottom: 8px;
+  font-family: monospace;
+}
+
+.muted {
+  opacity: 0.7;
+}
+
+.progress-wrap {
+  margin-top: 16px;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.bar {
+  width: 100%;
+  height: 12px;
+  background: #333;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #4cc9f0, #7ef29a);
+}
+
+.message-box {
+  margin-top: 16px;
+}
+
+.reveal {
+  display: none;
+  text-align: center;
+}
+
+.reveal.show {
+  display: block;
+}
+
+.reveal-badge {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(126, 242, 154, 0.12);
+  color: #bff8cf;
+  font-size: 13px;
+}
+
+.danger-glow {
+  margin-bottom: 10px;
+}
+
+.fun-box {
+  margin-top: 20px;
+}
+
+#countdown {
+  color: #bff8cf;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+#finalCode {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  width: 110px;
+  text-align: center;
+  font-size: 18px;
+  letter-spacing: 5px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.primary {
+  background: #7ef29a;
+  color: #0b1018;
+}
+
+.secondary {
+  background: #2a3242;
+  color: white;
+}
+
+.actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.footer {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 12px;
+  opacity: 0.6;
+}

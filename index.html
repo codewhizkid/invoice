@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secure Document Viewer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="card">
+    <div class="topbar">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>Secure Document Viewer</span>
+      </div>
+      <div class="status-pill">Encrypted Session</div>
+    </div>
+
+    <div class="content" id="loadingScreen">
+      <div class="eyebrow">Protected attachment</div>
+      <h1>Opening secure invoice</h1>
+      <p class="subtext">
+        Please wait while the protected document is verified and loaded.
+      </p>
+
+      <div class="terminal">
+        <div class="line">&gt; initializing encrypted file preview...</div>
+        <div class="line">&gt; validating document token...</div>
+        <div class="line muted" id="statusLine">&gt; establishing secure connection...</div>
+
+        <div class="progress-wrap">
+          <div class="progress-label">
+            <span id="progressText">Loading file...</span>
+            <span id="progressPercent">0%</span>
+          </div>
+          <div class="bar">
+            <div class="bar-fill" id="barFill"></div>
+          </div>
+        </div>
+
+        <div class="message-box">
+          <div class="message-text" id="messageText">
+            Stand by while the system processes the request.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="content reveal" id="revealScreen">
+      <div class="reveal-badge">Crisis averted</div>
+      <h2 class="danger-glow">FULL ACCESS GRANTED</h2>
+
+      <div id="countdown">15:00</div>
+
+      <p>...to absolutely nothing.</p>
+      <p>You have been harmlessly, dramatically, and very lovingly pranked.</p>
+
+      <div class="fun-box">
+        <div><strong>Final verification required:</strong></div>
+        <p>Enter a 4-digit code to complete access.</p>
+
+        <input type="password" maxlength="4" id="finalCode" placeholder="••••" />
+        <button class="primary" id="verifyBtn">Verify Access</button>
+
+        <div id="finalMessage" style="display:none; margin-top:15px;">
+          <p><strong>Access confirmed.</strong></p>
+          <p>Just kidding. You’ve been pranked 😌</p>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="primary" id="replayBtn">Run dramatic scan again</button>
+        <button class="secondary" id="closeBtn">Accept my fate</button>
+      </div>
+    </div>
+
+    <div class="footer">
+      This page performs no real access or tracking.
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
